@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# Archivos generados por RenderCV
+rendercv_output/
+**/rendercv_output/
+output/
+*.pdf
+*.png
+*.html
+*.typ
+
+# CVs privados de estudiantes
+datos/mi-cv.yaml
+datos/*-privado.yaml

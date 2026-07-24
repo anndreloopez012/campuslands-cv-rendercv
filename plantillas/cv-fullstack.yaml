@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: NOMBRE_COMPLETO
+  headline: Desarrollador fullstack junior | Frontend, backend y bases de datos
+  location: Ciudad, Guatemala
+  email: correo@ejemplo.com
+  phone: "+502 5555 5555"
+  website: https://github.com/USUARIO_GITHUB
+  social_networks:
+    - network: GitHub
+      username: USUARIO_GITHUB
+    - network: LinkedIn
+      username: USUARIO_LINKEDIN
+  sections:
+    perfil:
+      - Estudiante de Campuslands con practica en interfaces web, logica de programacion, APIs y bases de datos. Me interesa construir soluciones completas, desde la estructura visual hasta el consumo y persistencia de datos.
+    stack fullstack:
+      - label: Frontend
+        details: HTML, CSS, JavaScript
+      - label: Backend
+        details: Node.js, Express, Java, Spring Boot, PHP, Laravel, C#, .NET
+      - label: Bases de datos
+        details: MySQL I, MySQL II, MongoDB I, MongoDB II
+      - label: Herramientas
+        details: GitHub, Git, Docker basico, terminal
+    proyectos:
+      - name: Panel de estadisticas para videojuegos
+        date: "2026"
+        summary: Interfaz para consultar jugadores, rankings y estadisticas de rendimiento.
+        highlights:
+          - Diseñe una estructura clara para separar vistas, datos y logica.
+          - Aplique filtros, rankings y calculos de promedio.
+          - Documente como ejecutar y validar el proyecto.
+      - name: CRUD academico con API y base de datos
+        date: "2026"
+        summary: Proyecto fullstack para registrar datos, consultarlos y actualizarlos desde una interfaz.
+        highlights:
+          - Separe frontend, backend y documentacion.
+          - Use rutas, validaciones y modelos de datos.
+          - Aplique Git con commits por avance.
+    formacion:
+      - institution: Campuslands
+        area: Desarrollo fullstack
+        degree: Estudiante
+        start_date: 2026-01
+        end_date: present
+        location: Guatemala
+        highlights:
+          - Ejercicios progresivos en logica, estructura, Git, frontend, backend y bases de datos.
+    fortalezas:
+      - label: Producto
+        details: pienso en flujo de usuario, estructura, datos y mantenibilidad
+      - label: Aprendizaje
+        details: puedo leer documentacion, probar ejemplos y mejorar con feedback
+design:
+  theme: classic
+locale:
+  language: english
+settings:
+  current_date: today
+  render_command:
+    output_folder: rendercv_output
+  pdf_title: NOMBRE_COMPLETO - CV

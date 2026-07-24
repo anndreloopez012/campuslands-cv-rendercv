@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: NOMBRE_COMPLETO
+  headline: Desarrollador backend junior | APIs, bases de datos y Git
+  location: Ciudad, Guatemala
+  email: correo@ejemplo.com
+  phone: "+502 5555 5555"
+  website: https://github.com/USUARIO_GITHUB
+  social_networks:
+    - network: GitHub
+      username: USUARIO_GITHUB
+    - network: LinkedIn
+      username: USUARIO_LINKEDIN
+  sections:
+    perfil:
+      - Desarrollador junior en formacion con interes en backend, diseno de APIs, bases de datos relacionales y no relacionales. Me enfoco en escribir codigo entendible, validar datos y documentar decisiones.
+    stack backend:
+      - label: Lenguajes
+        details: JavaScript, Python, Java, PHP, C#
+      - label: Backend
+        details: Node.js, Express, Spring Boot, Laravel, .NET
+      - label: Bases de datos
+        details: MySQL I, MySQL II, MongoDB I, MongoDB II
+      - label: Herramientas
+        details: GitHub, Git, Docker basico, terminal, Postman o cliente HTTP
+    proyectos:
+      - name: API de torneos deportivos
+        date: "2026"
+        summary: API para registrar equipos, resultados y tabla de posiciones.
+        highlights:
+          - Modele entidades, rutas y reglas de puntaje.
+          - Valide entradas antes de guardar informacion.
+          - Documente endpoints, ejemplos de request y respuestas esperadas.
+      - name: Gestion de inventario con base de datos
+        date: "2026"
+        summary: Proyecto para consultar productos, filtrar categorias y calcular disponibilidad.
+        highlights:
+          - Use consultas SQL y estructura de carpetas separada.
+          - Aplique nombres claros para controladores, rutas y servicios.
+    formacion:
+      - institution: Campuslands
+        area: Backend y bases de datos
+        degree: Estudiante
+        start_date: 2026-01
+        end_date: present
+        location: Guatemala
+        highlights:
+          - Practicas de Git, logica, APIs, MySQL, MongoDB y frameworks.
+    buenas practicas:
+      - label: Codigo
+        details: funciones pequenas, nombres claros, validaciones y respuestas consistentes
+      - label: Git
+        details: ramas por cambio, commits descriptivos, pull requests hacia dev
+design:
+  theme: classic
+locale:
+  language: english
+settings:
+  current_date: today
+  render_command:
+    output_folder: rendercv_output
+  pdf_title: NOMBRE_COMPLETO - CV

@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: NOMBRE_COMPLETO
+  headline: Desarrollador junior en formacion | Campuslands
+  location: Ciudad, Guatemala
+  email: correo@ejemplo.com
+  phone: "+502 5555 5555"
+  website: https://github.com/USUARIO_GITHUB
+  social_networks:
+    - network: GitHub
+      username: USUARIO_GITHUB
+    - network: LinkedIn
+      username: USUARIO_LINKEDIN
+  sections:
+    perfil:
+      - Estudiante de informatica en Campuslands con enfoque en desarrollo de software, bases de datos y control de versiones. Me interesa construir soluciones claras, ordenadas y utiles para problemas reales.
+    stack tecnico:
+      - label: Lenguajes
+        details: Python, JavaScript, Java, PHP, C#
+      - label: Frontend
+        details: HTML, CSS, JavaScript
+      - label: Backend
+        details: Node.js, Express, Spring Boot, Laravel, .NET
+      - label: Bases de datos
+        details: MySQL I, MySQL II, MongoDB I, MongoDB II
+      - label: Herramientas
+        details: Git, GitHub, Docker basico, terminal
+    proyectos:
+      - name: Sistema de inventario para tienda deportiva
+        date: "2026"
+        summary: Proyecto academico para registrar productos, controlar stock y generar reportes basicos.
+        highlights:
+          - Organice el proyecto en carpetas separadas para datos, logica y documentacion.
+          - Aplique arreglos, funciones, condicionales y ciclos para procesar inventario.
+          - Documente instrucciones de uso y ejemplos de entrada y salida.
+      - name: API basica para gestion de jugadores
+        date: "2026"
+        summary: Practica de backend para crear rutas, validar datos y estructurar respuestas.
+        highlights:
+          - Modele jugadores, equipos y estadisticas.
+          - Use rutas separadas para crear, listar, actualizar y consultar datos.
+          - Mantengo commits claros para explicar la evolucion del proyecto.
+    formacion:
+      - institution: Campuslands
+        area: Desarrollo de software
+        degree: Estudiante
+        start_date: 2026-01
+        end_date: present
+        location: Guatemala
+        highlights:
+          - Practica de logica, Git, estructura de proyectos y desarrollo web.
+          - Ejercicios con Python, JavaScript, MySQL, MongoDB, Node.js, PHP, Java, C# y frameworks.
+    experiencia:
+      - company: Proyecto academico Campuslands
+        position: Desarrollador en formacion
+        start_date: 2026-01
+        end_date: present
+        location: Guatemala
+        highlights:
+          - Desarrollo ejercicios practicos simulando necesidades reales.
+          - Uso ramas, commits y pull requests para trabajar de forma ordenada.
+          - Reviso instrucciones antes de programar para reducir errores de estructura.
+    habilidades blandas:
+      - label: Trabajo
+        details: orden, lectura de instrucciones, disciplina, comunicacion y mejora continua
+      - label: Analisis
+        details: separacion de problemas, validacion de datos, pruebas manuales y documentacion
+    idiomas:
+      - label: Espanol
+        details: nativo
+      - label: Ingles
+        details: tecnico basico en proceso de mejora
+design:
+  theme: classic
+  page:
+    size: us-letter
+    top_margin: 0.65in
+    bottom_margin: 0.65in
+    left_margin: 0.65in
+    right_margin: 0.65in
+  colors:
+    name: rgb(0, 79, 144)
+    headline: rgb(0, 79, 144)
+    connections: rgb(0, 79, 144)
+    section_titles: rgb(0, 79, 144)
+    links: rgb(0, 79, 144)
+  typography:
+    font_size:
+      body: 10pt
+      name: 26pt
+      section_titles: 1.25em
+  links:
+    underline: false
+    show_external_link_icon: false
+  header:
+    alignment: center
+  section_titles:
+    type: with_partial_line
+locale:
+  language: english
+settings:
+  current_date: today
+  render_command:
+    output_folder: rendercv_output
+  pdf_title: NOMBRE_COMPLETO - CV

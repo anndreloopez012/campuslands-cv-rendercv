@@ -1,0 +1,60 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
+cv:
+  name: NOMBRE_COMPLETO
+  headline: Desarrollador junior | Primer empleo en tecnologia
+  location: Ciudad, Guatemala
+  email: correo@ejemplo.com
+  phone: "+502 5555 5555"
+  website: https://github.com/USUARIO_GITHUB
+  social_networks:
+    - network: GitHub
+      username: USUARIO_GITHUB
+    - network: LinkedIn
+      username: USUARIO_LINKEDIN
+  sections:
+    perfil:
+      - Estudiante de Campuslands con base en logica de programacion, estructura de proyectos y Git. Busco mi primera oportunidad para aportar en desarrollo de software, aprender de un equipo tecnico y entregar trabajo ordenado.
+    formacion:
+      - institution: Campuslands
+        area: Desarrollo de software
+        degree: Estudiante
+        start_date: 2026-01
+        end_date: present
+        location: Guatemala
+        highlights:
+          - Practica incremental con ejercicios de logica, bases de datos, backend y frontend.
+          - Entregas usando ramas, commits descriptivos y pull requests.
+    proyectos academicos:
+      - name: Inventario de productos con JavaScript
+        date: "2026"
+        summary: Aplicacion de consola para registrar productos, calcular totales y filtrar datos.
+        highlights:
+          - Use arreglos, objetos, funciones y validaciones.
+          - Separe datos, logica y pruebas manuales.
+      - name: Consultas basicas de MySQL
+        date: "2026"
+        summary: Practica de tablas, relaciones simples, filtros y reportes.
+        highlights:
+          - Escribi consultas SELECT, WHERE, ORDER BY y JOIN basico.
+          - Documente resultados esperados para verificar cada consulta.
+    stack tecnico:
+      - label: Base
+        details: Python, GitHub, HTML, CSS, JavaScript
+      - label: Bases de datos
+        details: MySQL I, MySQL II, MongoDB I, MongoDB II
+      - label: Backend en aprendizaje
+        details: Node.js, Express, Java, PHP, C#, Spring Boot, Laravel, .NET
+    fortalezas:
+      - label: Forma de trabajo
+        details: sigo instrucciones, documento procesos, pregunto con contexto y cuido la estructura
+      - label: Analisis
+        details: descompongo problemas, valido entradas y reviso resultados antes de entregar
+design:
+  theme: classic
+locale:
+  language: english
+settings:
+  current_date: today
+  render_command:
+    output_folder: rendercv_output
+  pdf_title: NOMBRE_COMPLETO - CV

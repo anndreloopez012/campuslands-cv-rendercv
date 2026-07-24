@@ -1,0 +1,8 @@
+services:
+  rendercv:
+    build: .
+    container_name: campuslands-cv-rendercv
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: bash scripts/compilar-cv.sh datos/estudiante.ejemplo.yaml
