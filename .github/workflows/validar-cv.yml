@@ -17,6 +17,15 @@ jobs:
       - name: Descargar repositorio
         uses: actions/checkout@v4
 
+      - name: Rechazar pull requests directos a main
+        if: github.event_name == 'pull_request' && github.base_ref == 'main' && github.head_ref != 'dev'
+        run: |
+          echo "Este pull request apunta a main."
+          echo "main es produccion. Los cambios de estudiantes deben abrirse hacia dev."
+          echo "Solo se acepta el flujo oficial dev -> main para publicar version estable."
+          echo "Cierra este PR y abre uno nuevo seleccionando dev como rama base."
+          exit 1
+
       - name: Preparar Python
         uses: actions/setup-python@v5
         with:
